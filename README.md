@@ -6,7 +6,7 @@
 [![Последний релиз](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems-RU?style=flat-square&color=6f42c1)](https://github.com/Minitaeva/Optimal-Control-Problems-RU/releases/latest)
 [![Лицензия MIT](https://img.shields.io/github/license/Minitaeva/Optimal-Control-Problems-RU?style=flat-square&color=22863a)](LICENSE)
 
-Здесь собран исходный код глав 2–10 с русскими комментариями и русскоязычные README разделов. В тексте книги даны листинги из [англоязычного оригинала](https://github.com/Minitaeva/Optimal-Control-Problems). В подписи к каждому листингу указан относительный путь к исходному файлу. Структура каталогов совпадает в обоих репозиториях.
+Здесь собран исходный код глав 2–10 с русскими комментариями и русскоязычные README разделов. В тексте книги даны листинги из этих файлов. В подписи к каждому листингу указан относительный путь к исходному файлу. Структура каталогов совпадает в обоих репозиториях.
 
 ## Структура
 
